@@ -68,7 +68,7 @@ if yuklenen_dosya is not None:
     st.info("Hassas sistem verileri yerelde maskelendi. Güvenli içerik Gemini altyapısı ile analiz ediliyor...")
     
     try:
-        model = genai.GenerativeModel('gemini-1.5-flash')
+        model = genai.GenerativeModel('gemini-pro')
         
         # Model prompt ayarı
         prompt = f"""Bir bilgisayar ve ağ mühendisi olarak aşağıdaki sunucu log dosyasını incele. 
